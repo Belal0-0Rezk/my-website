@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energix — Smart Energy Tracking Platform</title>
+  <meta name="description" content="Track, optimize and save energy with real-time inventory-based monitoring." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head> 
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <div class="nav-logo" onclick="showPage('home')" role="button" tabindex="0" aria-label="Go to home">
+      <span class="bolt">⚡</span> Energy<span>Saver</span>
+    </div>
+    <ul class="nav-links" role="list">
+      <li><a href="#home"      class="nav-link active" data-page="home"      onclick="showPage('home')">Home</a></li>
+      <li><a href="#team"      class="nav-link"        data-page="team"      onclick="showPage('team')">Team</a></li>
+      <li><a href="#page-inventory" class="nav-link"    onclick="showPage('inventory')">Dashboard</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <a href="#home"      onclick="showPage('home')">🏠  Home</a>
+  <a href="#team"      onclick="showPage('team')">👥  Team</a>
+  <a href="#inventory" onclick="showPage('inventory')">📊  Dashboard</a>
+</nav>
+
+
+<!-- ====================== HOME PAGE ====================== -->
+<div id="page-home" class="page active">
+<main>
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="section-label pt-5">⚡ Smart Energy Platform</div>
+        <h1 class="hero-headline">Track Energy.<br>Save More. <span class="text-emerald">Live Smarter.</span></h1>
+        <p class="hero-sub">Energix gives you real-time visibility into your energy consumption across all inventory units — identify waste, reduce costs, and hit your sustainability targets.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="showPage('inventory')">⚡ Get Started Free</button>
+          <button class="btn btn-outline" onclick="showPage('about')">Learn How It Works</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="val">2.4M</div><div class="lbl">kWh Tracked</div></div>
+          <div class="hero-stat"><div class="val">$180K</div><div class="lbl">Saved Monthly</div></div>
+          <div class="hero-stat"><div class="val">38%</div><div class="lbl">Avg. Reduction</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="energy-orb">
+          <div class="orb-ring"></div><div class="orb-ring"></div><div class="orb-ring"></div>
+          <div class="orb-center"><div class="orb-icon">⚡</div><div class="orb-text">Live Tracking</div></div>
+        </div>
+        <div class="badge-float b1">🟢 89 kWh saved today</div>
+        <div class="badge-float b2">📉 −32% vs last month</div>
+        <div class="badge-float b3">💰 $1,240 saved this week</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-strip">
+    <div class="container text-center">
+      <div class="section-label">What is advantage</div>
+        <h2 class="how-title">About Advantage</h2>
+      <div class="features-grid">
+        <div class="feature-item"><div class="feat-icon">📡</div><div class="feat-title">Real-Time Monitoring</div><p class="feat-desc">Live dashboards updating every 60 seconds across all your facilities and units.</p></div>
+        <div class="feature-item"><div class="feat-icon">🧠</div><div class="feat-title">AI-Powered Insights</div><p class="feat-desc">Smart anomaly detection and predictive recommendations to cut waste automatically.</p></div>
+        <div class="feature-item"><div class="feat-icon">📊</div><div class="feat-title">Weekly Reports</div><p class="feat-desc">Auto-generated reports per inventory unit with trends, savings, and action items.</p></div>
+        <div class="feature-item"><div class="feat-icon">🌿</div><div class="feat-title">Sustainability Goals</div><p class="feat-desc">Set carbon reduction targets and track ESG compliance progress in real time.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section section">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label">How It Works</div>
+        <h2 class="how-title">Simple. Powerful. Actionable.</h2>
+        <p class="how-sub">Get from zero to full energy visibility in under 15 minutes.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card"><div class="step-num">01</div><div class="step-icon">🏭</div><div class="step-title">Add Inventory Units</div><p class="step-desc">Register your facilities, warehouses, or equipment as inventory units.</p></div>
+        <div class="step-card"><div class="step-num">02</div><div class="step-icon">🔌</div><div class="step-title">Connect Meters</div><p class="step-desc">Integrate with smart meters, IoT sensors, or manually input readings.</p></div>
+        <div class="step-card"><div class="step-num">03</div><div class="step-icon">📈</div><div class="step-title">Track &amp; Analyze</div><p class="step-desc">Our engine surfaces waste hotspots, saving opportunities, and trends.</p></div>
+        <div class="step-card"><div class="step-num">04</div><div class="step-icon">💡</div><div class="step-title">Take Action</div><p class="step-desc">Follow AI recommendations and watch your energy bill drop.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="section-label" style="margin:0 auto 16px">Start Today</div>
+        <h2>Ready to Slash Your Energy Bill?</h2>
+        <p>Join 500+ businesses already saving with Energix. No credit card required.</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" onclick="showPage('inventory')">⚡ Launch Dashboard</button>
+          <button class="btn btn-outline" onclick="showPage('team')">Meet the Team</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</div><!-- /page-home -->
+
+<!-- ====================== INVENTORY / DASHBOARD PAGE ====================== -->
+<div id="page-inventory" class="page">
+<main aria-label="Inventory Dashboard">
+  <div class="container">
+    <header class="dash-header">
+      <div>
+        <h2>⚡ Inventory Dashboard</h2>
+        <p class="dash-meta" id="dash-meta">Loading data…</p>
+      </div>
+      <button class="btn btn-primary" id="refresh-btn" onclick="refreshInventory()">🔄 Refresh Data</button>
+    </header>
+    <div class="dash-stats">
+      <div class="dash-stat-card"><div class="ds-icon">⚡</div><div class="ds-val" id="total-consumed">—</div><div class="ds-lbl">Total Consumed (kWh)</div></div>
+      <div class="dash-stat-card"><div class="ds-icon">🌿</div><div class="ds-val" id="total-saved">—</div><div class="ds-lbl">Total Saved (kWh)</div></div>
+      <div class="dash-stat-card"><div class="ds-icon">💰</div><div class="ds-val" id="total-money">—</div><div class="ds-lbl">Total Money Saved</div></div>
+      <div class="dash-stat-card"><div class="ds-icon">📍</div><div class="ds-val" id="total-units">—</div><div class="ds-lbl">Active Inventory Units</div></div>
+    </div>
+    <div class="inv-toolbar">
+      <div class="inv-search">
+        <span>🔍</span>
+        <input type="text" id="search-input" placeholder="Search inventory units…" oninput="filterInventory()" aria-label="Search" />
+      </div>
+      <div class="filter-btns">
+        <button class="filter-btn active" onclick="setFilter('all',this)">All</button>
+        <button class="filter-btn" onclick="setFilter('low',this)">🟢 Efficient</button>
+        <button class="filter-btn" onclick="setFilter('medium',this)">🟡 Moderate</button>
+        <button class="filter-btn" onclick="setFilter('high',this)">🔴 High Usage</button>
+      </div>
+    </div>
+    <div class="inventory-grid" id="inventory-grid"></div>
+  </div>
+</main>
+</div><!-- /page-inventory -->
+
+<!-- ====================== ABOUT PAGE ====================== -->
+<div id="page-about" class="page">
+<main aria-label="About Energix">
+  <div class="container">
+    <section class="about-hero">
+      <div class="section-label">About Energix</div>
+      <h1>Powering a <span class="text-emerald">Sustainable Future</span><br>Through Smart Data</h1>
+      <p class="lead">Energix was born from a simple observation: most organizations have no idea how much energy they're wasting — until the bill arrives. We set out to change that.</p>
+    </section>
+    <div class="about-body">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-label">Our Story</div>
+          <h2>The Platform Idea</h2>
+          <p>Energy inefficiency costs businesses billions every year — not just in money, but in needless carbon emissions that accelerate climate change. Traditional energy auditing is expensive, slow, and only happens once or twice a year. Energix disrupts this model by bringing continuous, real-time visibility to every inventory unit a company operates.</p>
+          <p>Our platform connects to smart meters, IoT sensors, and manual input sources to aggregate consumption data across facilities, warehouses, data centers, retail stores, or any equipment cluster you define as an "inventory unit."</p>
+          <blockquote class="about-highlight">"You can't manage what you can't measure — and you can't reduce what you can't manage."</blockquote>
+          <p>The purpose of Energix is to close the information gap between energy usage and the decision-makers who can act on it. By translating raw kWh data into financial savings, CO₂ impact, and actionable recommendations, we make sustainability a competitive advantage rather than a compliance burden.</p>
+        </div>
+        <div class="about-side">
+          <div class="platform-card">
+            <h3>Platform at a Glance</h3>
+            <div class="platform-stats">
+              <div class="ps-row"><span class="ps-label">Founded</span><span class="ps-val">2023</span></div>
+              <div class="ps-row"><span class="ps-label">Team Size</span><span class="ps-val">5 Members</span></div>
+              <div class="ps-row"><span class="ps-label">Sites Monitored</span><span class="ps-val">340+</span></div>
+              <div class="ps-row"><span class="ps-label">kWh Tracked</span><span class="ps-val">2.4M+</span></div>
+              <div class="ps-row"><span class="ps-label">Avg. Savings</span><span class="ps-val">38%</span></div>
+              <div class="ps-row"><span class="ps-label">CO₂ Prevented</span><span class="ps-val">1,200 t</span></div>
+            </div>
+          </div>
+          <div class="mission-box">
+            <h3>🌍 Our Mission</h3>
+            <p>To make energy transparency the global default — so that every organization, regardless of size, can reduce consumption, cut costs, and contribute to a carbon-neutral future.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="timeline">
+      <div class="section-label">مراحل تطور الفكرة</div>
+      <h2>Idea Evolution Stages</h2>
+      <p class="timeline-sub">From a spreadsheet frustration to a full-scale energy intelligence platform.</p>
+      <div class="timeline-items">
+        <div class="t-item"><div class="t-dot">💡</div><div class="t-content"><div class="t-phase">Phase 1 — 2022 Q1</div><div class="t-title">المرحلة الأولى: تحديد المشكلة (Problem Discovery)</div><p class="t-desc">The founding team was working inside a mid-sized manufacturing facility when they noticed a pattern: monthly energy bills arrived with no breakdown, no benchmark, and no actionable insight. The core problem was clear — organizations are flying blind on energy.</p></div></div>
+        <div class="t-item"><div class="t-dot">🔬</div><div class="t-content"><div class="t-phase">Phase 2 — 2022 Q3</div><div class="t-title">المرحلة الثانية: البحث والتحقق (Research & Validation)</div><p class="t-desc">We interviewed over 40 operations managers across manufacturing, retail, and hospitality. The recurring theme: granularity. We validated that inventory-level tracking was the missing layer.</p></div></div>
+        <div class="t-item"><div class="t-dot">🛠️</div><div class="t-content"><div class="t-phase">Phase 3 — 2023 Q1</div><div class="t-title">المرحلة الثالثة: بناء النموذج الأولي (MVP Build)</div><p class="t-desc">The first version of Energix tracked 8 units for a single client. Despite its simplicity, the client identified $12,000 in monthly waste within the first two weeks of use — our proof of concept.</p></div></div>
+        <div class="t-item"><div class="t-dot">🚀</div><div class="t-content"><div class="t-phase">Phase 4 — 2023 Q3</div><div class="t-title">المرحلة الرابعة: الإطلاق والتوسع (Launch & Scale)</div><p class="t-desc">Energix launched publicly, onboarding 30 clients in the first 90 days. The automated report generator became our most-loved feature.</p></div></div>
+        <div class="t-item"><div class="t-dot">🧠</div><div class="t-content"><div class="t-phase">Phase 5 — 2024 Ongoing</div><div class="t-title">المرحلة الخامسة: الذكاء الاصطناعي والمستقبل (AI & The Road Ahead)</div><p class="t-desc">We introduced AI-powered anomaly detection and predictive forecasting. Upcoming: carbon credit tracking, multi-site benchmarking, and a mobile app.</p></div></div>
+      </div>
+    </section>
+  </div>
+</main>
+</div><!-- /page-about -->
+
+<!-- ====================== TEAM PAGE ====================== -->
+<div id="page-team" class="page">
+<main aria-label="Our Team">
+  <div class="container">
+    <section class="team-hero">
+      <div class="section-label" style="margin:0 auto 16px">Our People</div>
+      <h1>The Minds Behind <span class="text-emerald">Energix</span></h1>
+      <p>A passionate team of engineers, designers, and data scientists united by one goal: make energy waste history.</p>
+    </section>
+    <section class="team-section">
+      <div class="team-grid">
+        <article class="team-card" tabindex="0"><div class="avatar-initials">A</div><div class="team-name">Ahmed Ala</div><div class="team-role">Team lead</div><div class="team-dept">ESG & Client Success</div><div class="team-socials"><a href="#" class="social-link">💼</a><a href="#" class="social-link">🐦</a><a href="#" class="social-link">✉️</a></div></article>
+        <article class="team-card" tabindex="0"><div class="avatar-initials" style="background:linear-gradient(135deg,#667eea,#764ba2)">BR</div><div class="team-name">Belal Rezk</div><div class="team-role">Lead Engineer & Presenter</div><div class="team-dept">Backend & IoT Integration</div><div class="team-socials"><a href="#" class="social-link">💼</a><a href="#" class="social-link">🐙</a><a href="#" class="social-link">✉️</a></div></article>
+        <article class="team-card" tabindex="0"><div class="avatar-initials" style="background:linear-gradient(135deg,#f7971e,#ffd200)">SO</div><div class="team-name">Sohib Osama</div><div class="team-role">Sustainability Lead & Hardware</div><div class="team-dept">IoT Integration</div><div class="team-socials"><a href="#" class="social-link">💼</a><a href="#" class="social-link">🐙</a><a href="#" class="social-link">✉️</a></div></article>
+        <article class="team-card" tabindex="0"><div class="avatar-initials" style="background:linear-gradient(135deg,#f953c6,#b91d73)">Y</div><div class="team-name">Yousiff</div><div class="team-role">Writer</div><div class="team-dept">Design & User Experience</div><div class="team-socials"><a href="#" class="social-link">💼</a><a href="#" class="social-link">🎨</a><a href="#" class="social-link">✉️</a></div></article>
+        <article class="team-card" tabindex="0"><div class="avatar-initials" style="background:linear-gradient(135deg,#11998e,#38ef7d)">MA</div><div class="team-name">Malak Ahmed</div><div class="team-role">Writer</div><div class="team-dept">Design & User Experience</div><div class="team-socials"><a href="#" class="social-link">💼</a><a href="#" class="social-link">🐦</a><a href="#" class="social-link">✉️</a></div></article>
+      </div>
+    </section>
+    <section class="values-section">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-label" style="margin:0 auto 12px">Our Values</div>
+          <h2>What Drives Us</h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-card"><div class="val-icon">🌿</div><div class="val-title">Sustainability First</div><p class="val-desc">Every feature we build is evaluated against its impact on the planet.</p></div>
+          <div class="value-card"><div class="val-icon">🔍</div><div class="val-title">Radical Transparency</div><p class="val-desc">Honest data — even uncomfortable data — is the only foundation for improvement.</p></div>
+          <div class="value-card"><div class="val-icon">🤝</div><div class="val-title">Client Partnership</div><p class="val-desc">We succeed when our clients' energy bills go down.</p></div>
+          <div class="value-card"><div class="val-icon">⚡</div><div class="val-title">Move Fast</div><p class="val-desc">Climate urgency demands product urgency. We ship at the speed the problem demands.</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+</div><!-- /page-team -->
+
+<!-- ====================== FOOTER ====================== -->
+<!-- <footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="cursor:default"><span class="bolt">⚡</span> Ener<span>gix</span></div>
+        <p>The smart energy tracking platform built for businesses that want to save money and reduce their carbon footprint.</p>
+      </div>
+      <nav class="footer-col" aria-label="Platform links">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#inventory" onclick="handleNavClick(event,'inventory')">Dashboard</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#">API Docs</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Company links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about" onclick="handleNavClick(event,'about')">About</a></li>
+          <li><a href="#team"  onclick="handleNavClick(event,'team')">Team</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Support links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p id="footer-year">© 2025 Energix. All rights reserved.</p>
+      <p>Built with 💚 for a sustainable future</p>
+    </div>
+  </div>
+</footer> -->
+
+<!-- ====================== INVENTORY CARD MODAL ====================== -->
+<div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-header">
+      <div class="modal-icon" id="modal-icon">⚡</div>
+      <div class="modal-title"><h3 id="modal-title-text">—</h3><p id="modal-subtitle">—</p></div>
+    </div>
+    <div class="modal-metrics">
+      <div class="modal-metric"><div class="mm-val" id="mm-consumed" style="color:var(--danger)">—</div><div class="mm-lbl">Consumed (kWh)</div></div>
+      <div class="modal-metric"><div class="mm-val" id="mm-saved"    style="color:var(--emerald)">—</div><div class="mm-lbl">Saved (kWh)</div></div>
+      <div class="modal-metric"><div class="mm-val" id="mm-money"    style="color:var(--warn)">—</div><div class="mm-lbl">Money Saved ($)</div></div>
+    </div>
+    <button class="btn btn-primary" onclick="generateReport()" style="width:100%;justify-content:center;margin-bottom:8px;">📋 Generate Weekly Report</button>
+    <div class="weekly-report" id="weekly-report" aria-live="polite"></div>
+  </div>
+</div>
+
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast-icon" id="toast-icon">✅</span>
+  <span id="toast-msg">Done!</span>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
